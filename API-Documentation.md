@@ -48,9 +48,11 @@ Destroy colorpicker instance.
 |Property|Description|
 |----|----|
 |color|selected color string (hex)|
+|origin|'palette' or 'slider'. it is 'palette' when user click color chip in palette view. otherwise value is 'slider.'|
 
 ```js
 colorpicker.on('selectColor', function(e) {
     console.log(e.color);
+    console.log(e.origin);    // 'palette', 'slider'
 });
 ```
