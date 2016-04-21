@@ -17,7 +17,7 @@ Create color picker instance.
 ```html
 <div id="colorpicker"></div>
 <script>
-var colorpicker = tui.componenet.colorpicker.create({
+var colorpicker = tui.component.colorpicker.create({
     container: document.getElementById('colorpicker'),
     color: '#f9f9f9',
     preset: ['#181818', '#292929', '#393939']
